@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kochi Attractions Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            margin: 0;
+            padding: 20px;
+        }
+        h1 {
+            text-align: center;
+            color: darkblue;
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+        .card {
+            text-align: center;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            width: 220px;
+            background-color: white;
+            transition: transform 0.2s;
+        }
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: cover;
+            cursor: pointer;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card h3 {
+            margin: 10px 0;
+            color: darkblue;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Kochi Attractions</h1>
+
+<div class="gallery">
+    <div class="card">
+        <a href="hill_palace.html">
+            <img src="hill.jpg" alt="Hill Palace Museum">
+            <h3>Hill Palace Museum</h3>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="jew_town.html">
+            <img src="jew.jpg" alt="Jew Town">
+            <h3>Jew Town</h3>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="cherai_beach.html">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Cherai_Beach_Kochi.jpg" alt="Cherai Beach">
+            <h3>Cherai Beach</h3>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="chinese_fishing_nets.html">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Chinese_Fishing_Nets_Kochi.jpg" alt="Chinese Fishing Nets">
+            <h3>Chinese Fishing Nets</h3>
+        </a>
+    </div>
+
+    <div class="card">
+        <a href="backwaters.html">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Kerala_backwaters.jpg" alt="Kerala Backwaters">
+            <h3>Kerala Backwaters</h3>
+        </a>
+    </div>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kochi - My Hometown</title>
+<link rel="stylesheet" href="style.css">
+<style>
+
+body {
+    background-image: url('kochi.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    margin: 0;
+    padding: 20px 0;
+}
+
+h2 {
+    color: darkblue;
+    text-decoration: underline;
+    margin-bottom: 10px;
+}
+
+.block {
+    background-color: rgba(255,255,255,0.95);
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 10px;
+    max-width: 900px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+.attraction {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+
+.attraction img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 8px;
+}
+
+
+.attraction .content {
+    flex: 1;
+    min-width: 250px;
+}
+
+.attraction .content p {
+    line-height: 1.6;
+    margin: 10px 0;
+}
+
+
+.footer {
+    text-align: center;
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    padding: 20px 0;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.gallery .card {
+    text-align: center;
+    width: 230px;
+    cursor: pointer;
+}
+
+.gallery .card img {
+    width: 230px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: 0 auto;
+}
+
+.gallery .card h3 {
+    margin: 5px 0;
+    font-size: 14px;
+    color: darkblue;
+}
+
+
+@media (max-width: 900px) {
+    .block {
+        width: 90%;
+        padding: 15px;
+    }
+    .attraction {
+        flex-direction: column;
+        align-items: center;
+    }
+    .attraction .content {
+        min-width: 100%;
+    }
+    .attraction img {
+        max-width: 90%;
+    }
+}
+
+@media (max-width: 600px) {
+    .gallery {
+        flex-direction: column;
+        align-items: center;
+    }
+    .gallery .card {
+        width: 80%;
+    }
+    .gallery .card img {
+        width: 100%;
+        height: auto;
+    }
+}
+</style>
+</head>
+<body>
+
+<div class="block" style="background-color:darkblue;">
+    <h1 style="color:white; text-align:center;">KOCHI</h1>
+</div>
+
+<div class="block" style="background-color:lightblue; overflow:auto;">
+    <h2 style="text-align:center;">Explore Kochi</h2>
+    <div class="gallery-box">
+        <a href="#hill-palace"><img src="hill.jpg" alt="Hill Palace Museum"><h3>Hill Palace Museum</h3></a>
+        <a href="#jew-town"><img src="jew.jpg" alt="Jew Town"><h3>Jew Town</h3></a>
+        <a href="#cherai-beach"><img src="cherai.jpg" alt="Cherai Beach"><h3>Cherai Beach</h3></a>
+        <a href="#lulu"><img src="lulu.jpg" alt="Lulu International Mall"><h3>Lulu Mall</h3></a>
+    </div>
+</div>
+
+<div class="block">
+    <h2>About Kochi</h2>
+    <p><b>Kochi</b>, often called the <i>"Queen of the Arabian Sea"</i>, is a vibrant port city in Kerala blending tradition and modernity. Known for its historic spice trade, it has been influenced by Arabs, Chinese, Portuguese, Dutch, and British cultures.</p>
+    <p>Famous for <b>backwaters</b>, <i>Chinese fishing nets</i>, <u>heritage buildings</u>, and colorful festivals. Attractions include <u>Hill Palace Museum</u>, <u>Jew Town</u>,<u>Cherai beach</u>, and <u>the lulu international shopping mall</u>.</p>
+    <p>Today, Kochi is also Kerala’s <b>commercial capital</b>, known for IT hubs, art galleries, and international events like the <u>Kochi-Muziris Biennale</u>.</p>
+    <p>More info: <a href="https://en.wikipedia.org/wiki/Kochi" target="_blank">Wikipedia</a></p>
+</div>
+
+
+<div id="hill-palace" class="block">
+    <h2>Hill Palace Museum</h2>
+    <div class="attraction">
+        <img src="hill.jpg" alt="Hill Palace Museum">
+        <div class="content">
+            <p>The <b>Hill Palace Museum</b>, located in <u>Tripunithura</u>, is Kerala’s largest archaeological museum. Once the official residence of the Cochin Maharaja, this majestic palace complex was built in 1865.</p>
+            <p>Spread across <b>54 acres</b>, the museum houses <u>49 buildings</u> built in traditional Kerala style. It displays royal artifacts including the king’s throne, ornaments, weapons, manuscripts, and paintings.</p>
+            <p>Surrounded by a <i>lush garden</i>, the Hill Palace also has a deer park and children's park, making it popular for families and history lovers.</p>
+            <p><a href="https://en.wikipedia.org/wiki/Hill_Palace,_Tripunithura" target="_blank">Learn More</a></p>
+        </div>
+    </div>
+</div>
+
+<div id="jew-town" class="block">
+    <h2>Jew Town</h2>
+    <div class="attraction">
+        <img src="jew.jpg" alt="Jew Town Kochi">
+        <div class="content">
+            <p><b>Jew Town</b> is located between <i>Mattancherry Palace</i> and the historic <u>Paradesi Synagogue</u>. It reflects the rich history of the Jewish community that once flourished here.</p>
+            <p>The narrow street is lined with <b>antique shops</b>, <i>spice markets</i>, and old houses with European and Kerala architecture. Tourists can buy spices, handicrafts, and souvenirs.</p>
+            <p>At the heart of Jew Town lies the Paradesi Synagogue, built in 1568, with beautiful chandeliers, hand-painted tiles, and historic scrolls.</p>
+            <p><a href="https://en.wikipedia.org/wiki/Paradesi_Synagogue" target="_blank">Learn More</a></p>
+        </div>
+    </div>
+</div>
+
+<div id="cherai-beach" class="block">
+    <h2>Cherai Beach</h2>
+    <div class="attraction">
+        <img src="cherai.jpg" alt="Cherai Beach">
+        <div class="content">
+            <p><b>Cherai Beach</b> is a serene and beautiful beach located on Vypin Island, known for its long coastline, golden sand, and calm waters.</p>
+            <p>Ideal for swimming, sunbathing, and relaxing. Fishing boats, coconut groves, and backwaters nearby add to its charm.</p>
+            <p>Early mornings and evenings are perfect to enjoy the peaceful atmosphere and stunning views.</p>
+            <p><a href="https://en.wikipedia.org/wiki/Cherai_Beach" target="_blank">Learn More</a></p>
+        </div>
+    </div>
+</div>
+
+<div id="lulu" class="block">
+    <h2>Lulu International Shopping Mall</h2>
+    <div class="attraction">
+        <img src="lulu.jpg" alt="Lulu International Shopping Mall">
+        <div class="content">
+            <p><b>Lulu International Shopping Mall</b> is one of the largest shopping malls in India, located in Edapally, Kochi. It is a major attraction for shopping, dining, and entertainment.</p>
+            <p>The mall features a wide range of <b>international and local brands</b>, a multi-cuisine food court, and a large <i>entertainment zone</i> including a multiplex cinema.</p>
+            <p>Visitors enjoy shopping for fashion, electronics, and groceries, as well as attending events and seasonal exhibitions hosted inside the mall.</p>
+            <p><a href="https://en.wikipedia.org/wiki/Lulu_International_Shopping_Mall,_Kochi" target="_blank">Learn More</a></p>
+        </div>
+    </div>
+</div>
+</body>
+</html>
